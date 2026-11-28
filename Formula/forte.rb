@@ -5,16 +5,16 @@ class Forte < Formula
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/FortePlatforms/homebrew-tap/releases/download/v0.0.6/forte-darwin-arm64"
-    sha256 "cfb8d8cd2a60281c4f08f9cf22cd81dbd2f94a56a1788c93ffa0c3f2f181d744"
+    sha256 "b047526261084fac6e438b5301fe3fe04857399c73cbccda4aeac5ba8f8e10ef"
   elsif OS.mac?
     url "https://github.com/FortePlatforms/homebrew-tap/releases/download/v0.0.6/forte-darwin-x64"
-    sha256 "25fa1d5006a40cef6cdc14ff61a1a8a11375d7c6c3df024a04acbc3fc5d8234d"
+    sha256 "0ef20c332e2637b161d861d563715f19c259a8082b7a891ce6f27e5a0a5186d1"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://github.com/FortePlatforms/homebrew-tap/releases/download/v0.0.6/forte-linux-arm64"
-    sha256 "4fc0b4a28610ba77875db8514adf9b923f4aa7b0b1f40fc610cd52c9c7da4418"
+    sha256 "04797ccdcbe6eb6e7e73d7569376ce6ad5d978bd1549a7afe8c8ada5661c84e4"
   elsif OS.linux?
     url "https://github.com/FortePlatforms/homebrew-tap/releases/download/v0.0.6/forte-linux-x64"
-    sha256 "7f07445a2abcb1f29b289b9ae76f5d7788d20e2e29e12ba235f09e73362c5046"
+    sha256 "9055d724e050a84981a750270208dde9035aa8b79ee285d508ad2c4a2a2dc64b"
   end
 
   def install
